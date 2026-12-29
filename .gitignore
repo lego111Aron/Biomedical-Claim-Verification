@@ -1,0 +1,9 @@
+data
+tmp
+*.parquet
+.venv
+__pycache__
+models
+.ruff_cache
+.vscode
+terminal
