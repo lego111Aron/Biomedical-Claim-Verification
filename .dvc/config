@@ -1,0 +1,4 @@
+[core]
+    remote = local_nas
+['remote "local_nas"']
+    url = /home/aron/network_share/Education/University/Master of Science/1. semester/Machine Learning Operations/Project/dvc_storage/
